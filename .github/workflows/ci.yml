@@ -33,7 +33,7 @@ jobs:
 
   examples:
     name: Run examples
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Restore ubuntu-latest after upgrading Playwright to support Ubuntu 26.04.
     needs: check
 
     steps:
@@ -55,7 +55,7 @@ jobs:
 
   server-tests:
     name: Server self-tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Restore ubuntu-latest after upgrading Playwright to support Ubuntu 26.04.
     needs: check
 
     steps:
