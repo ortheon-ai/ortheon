@@ -2,6 +2,12 @@
   "name": "ortheon",
   "version": "0.7.0",
   "description": "Declarative behavioral spec framework: browser + API steps, named outputs, explicit assertions",
+  "license": "MIT",
+  "author": "Winton Welsh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ortheon-ai/ortheon.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=20"

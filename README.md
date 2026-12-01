@@ -831,4 +831,4 @@ npm run typecheck           # typescript --noEmit
 
 ## License
 
-MIT
+[MIT](LICENSE)
